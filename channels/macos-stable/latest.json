@@ -1,12 +1,12 @@
 {
-  "version": "1.0.4",
-  "notes": "MAP LED macOS Apple Silicon",
-  "channel": "stable",
-  "pub_date": "2026-11-14T00:42:05Z",
-  "platforms": {
-    "darwin-aarch64": {
-      "url": "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/macos-v1.0.4/MAP_LED_macOS_1.0.4.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgbWFjT1MgU3RhYmxlClJVUjNoT3NhaDUxU2Y1RVQ3aURmdXF0c2NXY0lkL2h3M3Y5UkhKTU0vTTFPY2Z4NE5RMGlBdDNaZFhJUE9HQXloZkcwdnNDanh2bkpMbHFVcHIvQWlxTXE3U3d5RzhHYW93QT0KdHJ1c3RlZCBjb21tZW50OiB0aW1lc3RhbXA6MTc5NDYxNjkyMwl2ZXJzaW9uOjEuMC40CmtxTDhIOHkwWkdBeEV3cmgwWjVCTUNvSXZYZW95Qml3RnhJRktrQmxIQWZONi9ZdU4wZXB2SFRDOUJ6alRQVjJLR0htMjBTeGh0REdtRCs3MGp2TkJnPT0K"
-    }
-  }
+    "pub_date":  "2026-12-06T18:35:16Z",
+    "platforms":  {
+                      "darwin-aarch64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgbWFjT1MgU3RhYmxlClJVUjNoT3NhaDUxU2YybnVRalVWbElsWGp4bCsyN25OOWRnVVc2cU9INUg1S2pLTzZGVkxxR3djMzlQb3VyOE42R010aHE5cGFjaHRmVU8rOUpLQWVUMkk3U0tuV3NnRGpBZz0KdHJ1c3RlZCBjb21tZW50OiB0aW1lc3RhbXA6MTc5NjU4MjA5Ngl2ZXJzaW9uOjEuMS4wCnUwOWNIWFdpVEkzQ1JHZVRBcktuVEpCcXJpVHFmcjFCdFAxZDRrM203QUJEc2R2THRZUlIvclNpcXRiQ3hjZ2Y0anNiN3Jnank3djBXdk5ndERLMEJnPT0K",
+                                             "url":  "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/macos-v1.1.0/MAP_LED_macOS_1.1.0.app.tar.gz"
+                                         }
+                  },
+    "channel":  "stable",
+    "version":  "1.1.0",
+    "notes":  "MAP LED macOS Apple Silicon"
 }

@@ -1,12 +1,12 @@
 {
-  "pub_date": "2026-11-14T00:37:35Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgV2luZG93cyBTdGFibGUKUlVUWHc3eEVoeGRlRmxsSEpKZnFuU3B5S2FiLzR0Y0k5RlVlUFRzZTVsSkU1emdLRUFaYXU4VEo2YlJmdStZR1ZBeC9TMW0xd1pJcERIUEpkbzlVcXdqMExEYWxwNUh5WmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NTkxMjk4CXZlcnNpb246MS4wLjQKY2pZeXhmZWtXVWs3OGltSCtyV3VuZzk2Qm5vVy9vbzhURFBoYXA1ZjR0VDRWZjFsWkVZUEhhMXE4ZmNrN3BvTUhpVGk1NDZDOVZjNTlZa1dIa0gvQXc9PQo=",
-      "url": "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/windows-v1.0.4/MAP_LED_Windows_Setup.exe"
-    }
-  },
-  "notes": "MAP LED Windows 1.0.4",
-  "channel": "stable",
-  "version": "1.0.4"
+    "version":  "1.1.0",
+    "notes":  "MAP LED Windows 1.1.0",
+    "channel":  "stable",
+    "pub_date":  "2026-12-06T18:32:17Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgV2luZG93cyBTdGFibGUKUlVUWHc3eEVoeGRlRm5QZCsydXR1VmNQWS9lT0laOVRaZ2R4UExDNWx4cFh5QUg2Nkw0SlUzVXNFN1lFVVBwZjN5S0kxYkwxVzIzTTc5Nk5ZNU9tS0E3RjZOTkhVcEtJcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgxNzUwCXZlcnNpb246MS4xLjAKWWc3bm9aRUo1WE1veXFJODc2Q0tseS9DT0FFaEt3S2FrMlBvcmNBNlQ4TnYvRXlZQnJQaWErOVpqQW9MWWpTK1lkNUhCcnFEUnpOR2xVMWtFS2UzQVE9PQo=",
+                                             "url":  "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/windows-v1.1.0/MAP_LED_Windows_Setup.exe"
+                                         }
+                  }
 }

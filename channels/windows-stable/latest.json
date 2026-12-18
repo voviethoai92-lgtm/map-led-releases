@@ -1,12 +1,12 @@
 {
-    "version":  "1.1.0",
-    "notes":  "MAP LED Windows 1.1.0",
-    "channel":  "stable",
-    "pub_date":  "2026-12-06T18:32:17Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgV2luZG93cyBTdGFibGUKUlVUWHc3eEVoeGRlRm5QZCsydXR1VmNQWS9lT0laOVRaZ2R4UExDNWx4cFh5QUg2Nkw0SlUzVXNFN1lFVVBwZjN5S0kxYkwxVzIzTTc5Nk5ZNU9tS0E3RjZOTkhVcEtJcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTgxNzUwCXZlcnNpb246MS4xLjAKWWc3bm9aRUo1WE1veXFJODc2Q0tseS9DT0FFaEt3S2FrMlBvcmNBNlQ4TnYvRXlZQnJQaWErOVpqQW9MWWpTK1lkNUhCcnFEUnpOR2xVMWtFS2UzQVE9PQo=",
-                                             "url":  "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/windows-v1.1.0/MAP_LED_Windows_Setup.exe"
-                                         }
-                  }
+  "version": "1.2.0",
+  "notes": "MAP LED Windows x64 1.2.0 — Canvas và lưới theo mét. Thêm LED LƯỚI P3, 1000 × 500 mm, 256 × 64 px.",
+  "channel": "stable",
+  "pub_date": "2026-12-18T07:50:15Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgV2luZG93cyBTdGFibGUKUlVUWHc3eEVoeGRlRm5YZ3k2eEplUFh4UnZkTWs5cDBUTDB5alRmSFI1Y01xWUxJbnZpaGhPV0I1ckdzK2R4MnNiZ3RtZjN1OExETkNPUWJ6aXFtOElTako0SWFNWTVlQVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTgwMDYwCXZlcnNpb246MS4yLjAKS05qWmZGV2s5dFZtSGhpa1FWNWRwVWpxL1B6TWlyMUxLdnQvUGJCVzltWm5HQ2gyL0FHd2F2OHdPWm1FTHU3Nm9yWEhOdUxKWUFtanNWYThQdW4vQ1E9PQo=",
+      "url": "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/windows-v1.2.0/MAP_LED_Windows_Setup.exe"
+    }
+  }
 }

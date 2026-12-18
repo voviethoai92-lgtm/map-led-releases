@@ -1,12 +1,12 @@
 {
-    "pub_date":  "2026-12-06T18:35:16Z",
-    "platforms":  {
-                      "darwin-aarch64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgbWFjT1MgU3RhYmxlClJVUjNoT3NhaDUxU2YybnVRalVWbElsWGp4bCsyN25OOWRnVVc2cU9INUg1S2pLTzZGVkxxR3djMzlQb3VyOE42R010aHE5cGFjaHRmVU8rOUpLQWVUMkk3U0tuV3NnRGpBZz0KdHJ1c3RlZCBjb21tZW50OiB0aW1lc3RhbXA6MTc5NjU4MjA5Ngl2ZXJzaW9uOjEuMS4wCnUwOWNIWFdpVEkzQ1JHZVRBcktuVEpCcXJpVHFmcjFCdFAxZDRrM203QUJEc2R2THRZUlIvclNpcXRiQ3hjZ2Y0anNiN3Jnank3djBXdk5ndERLMEJnPT0K",
-                                             "url":  "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/macos-v1.1.0/MAP_LED_macOS_1.1.0.app.tar.gz"
-                                         }
-                  },
-    "channel":  "stable",
-    "version":  "1.1.0",
-    "notes":  "MAP LED macOS Apple Silicon"
+  "version": "1.2.0",
+  "notes": "MAP LED macOS Apple Silicon 1.2.0 — Canvas và lưới theo mét. Thêm LED LƯỚI P3, 1000 × 500 mm, 256 × 64 px.",
+  "channel": "stable",
+  "pub_date": "2026-12-18T07:50:15Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgbWFjT1MgU3RhYmxlClJVUjNoT3NhaDUxU2YzbEtla2EwTEpDZEJMQUZoMTQwczVPVE13YWRLWTgrcFhlZnJ3dU4rU0h4aHFJRVNtYnh5RGloK3Q5YzRqSDc1bHpKcHd5T09xMHBrbXQ5NUtNdmNRVT0KdHJ1c3RlZCBjb21tZW50OiB0aW1lc3RhbXA6MTc5NzU4MDE1OQl2ZXJzaW9uOjEuMi4wCis4bktYMDA5MkNhYXBjWGZxbWdvVDJUTElpUUtJVVpNbVFHUnVJZndSNC9lQ09pNllZVGd3UTNnWXB3YWZxMGN2dWNRR1lqT2VhR3hoZnlrRHhneENBPT0K",
+      "url": "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/macos-v1.2.0/MAP_LED_macOS_1.2.0.app.tar.gz"
+    }
+  }
 }

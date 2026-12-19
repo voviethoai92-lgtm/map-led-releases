@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
-  "notes": "MAP LED Windows x64 1.2.0 — Canvas và lưới theo mét. Thêm LED LƯỚI P3, 1000 × 500 mm, 256 × 64 px.",
+  "version": "1.2.1",
+  "notes": "MAP LED Windows x64 1.2.1 — Sửa khe hở giữa các Slice khi xuất PNG. PNG theo mét như canvas. XML Resolume Arena giữ tọa độ pixel gốc.",
   "channel": "stable",
-  "pub_date": "2026-12-18T07:50:15Z",
+  "pub_date": "2026-12-19T16:20:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgV2luZG93cyBTdGFibGUKUlVUWHc3eEVoeGRlRm5YZ3k2eEplUFh4UnZkTWs5cDBUTDB5alRmSFI1Y01xWUxJbnZpaGhPV0I1ckdzK2R4MnNiZ3RtZjN1OExETkNPUWJ6aXFtOElTako0SWFNWTVlQVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTgwMDYwCXZlcnNpb246MS4yLjAKS05qWmZGV2s5dFZtSGhpa1FWNWRwVWpxL1B6TWlyMUxLdnQvUGJCVzltWm5HQ2gyL0FHd2F2OHdPWm1FTHU3Nm9yWEhOdUxKWUFtanNWYThQdW4vQ1E9PQo=",
-      "url": "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/windows-v1.2.0/MAP_LED_Windows_Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IE1BUCBMRUQgV2luZG93cyBTdGFibGUKUlVUWHc3eEVoeGRlRnJSSnl5am9zd01BMStLaDhDOEVmZXFxNWxEOHJTOXpMaUppVGI3U3BmOFE5OTl4VWFxNzlCZUExWVBNbkF2ZWgvaGlpQW1VWi9TR1Q5Ky95dm5JVUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjY3NzYzCXZlcnNpb246MS4yLjEKWU42Mk5QS29iMjVmTXVsNXcyVDBUZEk1YjBNakc3eDgwOTAvRmRXa08xRkdmUVpRTVFvcXN5WVAzTXRaU3dVd1hHVWF3ZzhQV0JaUGd4RnlYWFViRHc9PQo=",
+      "url": "https://github.com/voviethoai92-lgtm/map-led-releases/releases/download/windows-v1.2.1/MAP_LED_Windows_Setup.exe"
     }
   }
 }
